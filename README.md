@@ -3,7 +3,7 @@
 A full-stack web application built with Next.js 15, TailwindCSS, and Supabase Realtime, designed for seamless patient registration and instant staff monitoring with session state resilience.
 
 ## 🚀 Live Demo & Repository
-- **Deployed Application (Live URL):** [เดี๋ยวพอพี่เอาเว็บขึ้น Vercel ผ่านแล้ว ค่อยก๊อปลิงก์มาวางตรงนี้ครับ]
+- **Deployed Application (Live URL):** https://assdawut-agnos-front-end-candidate.vercel.app/
 - **Code Repository:** https://github.com/ArtSoHandsome/Agnos-front-end-candidate-assignment
 
 ---
